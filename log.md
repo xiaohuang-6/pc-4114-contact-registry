@@ -1,0 +1,7 @@
+# Work record
+
+I checked the PC-4114 prompt, its existing progress and the accepted solution list. The same-number GitHub issue title search did not return an earlier submission. I read [Liu et al. on ZnO particle motion and interfacial forces](https://pmc.ncbi.nlm.nih.gov/articles/PMC7042275/) for the role of measured torque and translation versus rotation. [Schlosshauer and Baker](https://arxiv.org/abs/physics/0401127) provide background on orientational constraints in diffusion-limited association. Those contexts motivate the comparison. The constructed profiles are not fits to those papers.
+
+An earlier synthetic first-hit experiment used a fourfold orientational term and a finite time horizon. Its aggregate hits and first-contact angle summaries cannot supply a transferable prediction of fusion. None of its measured numbers is needed for this result. I changed to a controlled steady reservoir problem and compared the two boundary flux distributions after layer reflection. A common first harmonic in the sine profiles prevents a trivial global angle shift. I evaluated the angular response through a constant-coefficient harmonic boundary test, bounded the remaining terms, and checked the fluxes on three grids by direct Fourier and radial difference solves. A finite Gram matrix then permitted a construction with several prescribed changes in the ordering of the two contact moments.
+
+Only the stated conditional claim is made. There is no historical priority claim for layer reversal, the variational principle or the small-contrast expansion.
